@@ -10,10 +10,6 @@ deleteIcon.addEventListener("click", function () {
   document.querySelector(".addForm").style.display = "none";
 });
 
-// addBtn.addEventListener("click", function () {
-//   document.querySelector(".addForm").style.display = "none";
-// });
-
 addBtn.addEventListener("click", function () {
   document.querySelector(".addForm").style.display = "none";
 
